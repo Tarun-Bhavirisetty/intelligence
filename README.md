@@ -91,11 +91,12 @@ It supports **Stripe payments**, **Cash on Delivery (COD)**, and features **an i
 ---
 
 ## ⚖️ License
+Copyright © 2026 Tarun Bhavirisetty
 
-**All Rights Reserved © 2025 [GVBharadwaj18]**
+This project is created for educational and personal portfolio purposes.
 
-This project and its source code are proprietary.  
-You may not copy, modify, or redistribute any part of this software without explicit written permission from the author.
+Permission is granted to view and use this project for learning purposes only.
+Unauthorized copying, redistribution, or commercial use is prohibited without prior permission.
 
 > See [Credits](#-credits) for attribution details.
 
